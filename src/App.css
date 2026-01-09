@@ -91,7 +91,7 @@ input::placeholder {
   display: flex;
   justify-content: center;
   align-items: center;
-  position: absolute;
+/*position: absolute; แก้ปุ่มลอย*/ 
   right: -30px;
   top: -10px;
   border-radius: 50%;
